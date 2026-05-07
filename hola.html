@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>fU3r4 d3 4qU1</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: #fdfdfd;
+            font-family: "Times New Roman", monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-shadow: 0 0 8px #ffffff;
+        }
+        .panel {
+            border: 1px solid #ffffff;
+            padding: 40px;
+            background: rgba(0, 255, 204, 0.02);
+            box-shadow: 0 0 30px rgba(0, 255, 204, 0.1);
+            text-align: center;
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            letter-spacing: 8px;
+            color:  #ffffff;
+        }
+        #mensaje {
+            font-size: 1.4rem;
+            color: #ffffff;
+            text-shadow: 0 0 10px #ffffff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="panel">
+        <h1>fU3r4 d3 4qU1</h1>
+        <!-- El navegador leerá esto, pero el código fuente es puro ruido -->
+        <p id="mensaje"></p>
+    </div>
+
+    <script>
+        // Los datos están "cifrados" en una secuencia numérica (Base64)
+        // Nadie sabrá qué dice viendo solo el código fuente.
+        const d4t4 = [ "bG9zIGFsaWVucyBlc3TDoW4gY2VyY2E=" ];
+
+        function r3nd3r() {
+            document.getElementById("mensaje").textContent = d4t4[0];
+        }
+
+        // Ejecutar la reconstrucción al cargar
+        window.onload = r3nd3r;
+    </script>
+</body>
+</html>
